@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "School İnfo";
+}
+
+<h2>Müəllimlər</h2>
+<ul>
+    @foreach (var teacher in ViewBag.Teachers)
+    {
+        <li>@teacher.Name - @teacher.Subject</li>
+    }
+</ul>
+
+<h2>Kitablar</h2>
+<ul>
+    @foreach (var book in ViewBag.Books)
+    {
+        <li>@book.Title - @book.Author</li>
+    }
+</ul>
